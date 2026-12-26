@@ -1,0 +1,6 @@
+{
+  "name": "ReelLog — Personal Movie Tracker",
+  "description": "A minimal, poster-first personal movie and series tracker with theatre expense analytics, Top 5 yearly shelves, and TMDB search.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
